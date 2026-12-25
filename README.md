@@ -11,6 +11,8 @@ FleDjSONは、JSONデータを視覚的に編集・操作できる汎用GUIエ�
 [![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE.md)
 [![Code Lines](https://img.shields.io/badge/Lines%20of%20Code-18%2C786-brightgreen)](https://github.com/yok-tottii/FleDjSON)
 
+> このリポジトリは、uv移行前のPoetry管理版を保存したものです。現在の開発は[FleDjSON](https://github.com/YokTotti/FleDjSON)（uv管理）で行っています。
+
 ## 特徴と機能
 
 - **JSONデータの視覚化**: 複雑なJSON構造をツリー形式で表示し、データ関係を把握しやすくします
@@ -52,8 +54,8 @@ FleDjSONは、JSONデータを視覚的に編集・操作できる汎用GUIエ�
 
 ```bash
 # リポジトリをクローン
-git clone https://github.com/yok-tottii/FleDjSON.git
-cd FleDjSON
+git clone https://github.com/YokTotti/FleDjSON-poetry.git
+cd FleDjSON-poetry
 
 # 依存関係をインストール
 poetry install
@@ -68,8 +70,8 @@ poetry run flet run src/main.py
 
 ```bash
 # リポジトリをクローン
-git clone https://github.com/yok-tottii/FleDjSON.git
-cd FleDjSON
+git clone https://github.com/YokTotti/FleDjSON-poetry.git
+cd FleDjSON-poetry
 
 # Poetryから依存関係をエクスポートしてインストール
 poetry export -f requirements.txt --output requirements.txt --without-hashes
